@@ -11,3 +11,6 @@ some sources that i thought will be useful for doing this are
 #day 3 of sprint 2 week 2
 I have tried to create the CSV report but for some reason i cant access the data base. i throws an error after i log in
 I need some help with that.
+
+#day 4 of sprint 2 week 2
+i am done with generating the CSV report... not just need to add the weekly and monthly attribute to it
