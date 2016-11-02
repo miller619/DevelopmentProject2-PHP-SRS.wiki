@@ -7,3 +7,7 @@ some sources that i thought will be useful for doing this are
 1. http://code.stephenmorley.org/php/creating-downloadable-csv-files/\
 2. http://www.computerhope.com/issues/ch001356.htm
 3. http://stackoverflow.com/questions/16251625/how-to-create-and-download-a-csv-file-from-php-script
+
+#day 3 of sprint 2 week 2
+I have tried to create the CSV report but for some reason i cant access the data base. i throws an error after i log in
+I need some help with that.
