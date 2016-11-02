@@ -8,4 +8,4 @@ Day 1 Abdulrahman’s commitments.
 On the first day i have been conducting research about user and admin log in with Madhawa.I have been also researching about designs and CSS implementation. For the coming days, i will be implementing what i have been researching about.
 
 Day 2 Abdulrahman's commitments.
-On 2/11/2016  I have had a scrum meeting with one of the team members to discuss about upcoming task to finilize it.
+On 2/11/2016  I have had a scrum meeting with one of the team members. We have discussed about an upcoming  task to finalize it.
